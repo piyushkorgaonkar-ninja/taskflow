@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TaskFlow – Student Task Management Application
 
-## Getting Started
+## Project Overview
 
-First, run the development server:
+TaskFlow is a full-stack student task management application developed to help students organize academic activities, manage daily tasks, and track their productivity.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The application provides a simple and user-friendly interface where users can create, manage, prioritize, and monitor their tasks.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Problem Statement
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Students often struggle to manage multiple academic assignments, projects, deadlines, and daily activities. Keeping track of tasks manually can lead to missed deadlines and poor time management.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+TaskFlow aims to address this problem by providing a centralized platform for organizing and tracking tasks.
 
-## Learn More
+## Project Objectives
 
-To learn more about Next.js, take a look at the following resources:
+- Simplify student task management.
+- Help users organize academic and personal activities.
+- Track task priorities and completion status.
+- Manage deadlines using due dates.
+- Provide secure user authentication.
+- Maintain separate task records for individual users.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Key Features
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- User registration and login.
+- Secure authentication using JWT.
+- Password hashing using bcrypt.
+- Interactive dashboard.
+- Create, edit, view, and delete tasks.
+- Task categories and priority management.
+- Task status tracking.
+- Due-date management.
+- Calendar view for scheduled tasks.
+- User-specific task management.
+- Responsive user interface.
 
-## Deploy on Vercel
+## Technology Stack
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Frontend:** Next.js, React.js, TypeScript, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** PostgreSQL
+- **Authentication:** JSON Web Token (JWT)
+- **Password Security:** bcrypt
+- **Development Tools:** Visual Studio Code, Git, GitHub
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Application Architecture
+
+TaskFlow follows a client-server architecture. The frontend communicates with the Express.js backend through REST APIs. The backend handles authentication and task operations, while PostgreSQL stores user and task information.
+
+JWT-based authentication protects user-specific operations and ensures that users can access only their own task records.
+
+## Project Outcome
+
+TaskFlow provides a functional platform for managing student activities in one place. It combines authentication, database integration, task management, and calendar functionality to support better organization and productivity.
+
+## Future Scope
+
+- Email and deadline reminders.
+- Advanced task filtering and searching.
+- Productivity analytics.
+- Recurring tasks.
+- Enhanced calendar functionality.
+
+## Author
+
+**Piyush Korgaonkar**
